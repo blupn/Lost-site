@@ -49,7 +49,6 @@ Kurulum yapmadan denemek için `chmod +x run.sh && ./run.sh` kullanabilirsin.
 Kayıtlar `~/.local/share/lostsite/` klasöründe tutulur. Yedek almak için bu
 klasörü kopyalaman yeterlidir.
 
-<img width="1920" height="1080" alt="yt" src="https://github.com/user-attachments/assets/d9e93ddc-cf18-42ed-ad77-c67f5db2af39" />
 <img width="1496" height="1005" alt="4" src="https://github.com/user-attachments/assets/3a1718f5-0a66-47fb-8bed-3ce6f12b40d8" />
 <img width="1508" height="1006" alt="3" src="https://github.com/user-attachments/assets/e4aa5b6a-d7de-4ede-8425-170482190ca4" />
 
